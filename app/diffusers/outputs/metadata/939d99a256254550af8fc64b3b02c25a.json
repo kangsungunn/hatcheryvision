@@ -1,0 +1,15 @@
+{
+  "id": "939d99a256254550af8fc64b3b02c25a",
+  "created_at": "2025-12-29T06:06:47.032907Z",
+  "model_id": "stabilityai/sdxl-turbo",
+  "prompt": "아니아니 '강아지' 사진을 만들어줘야지..",
+  "negative_prompt": null,
+  "width": 768,
+  "height": 768,
+  "steps": 4,
+  "guidance_scale": 0.0,
+  "seed": null,
+  "device": "cuda",
+  "image_file": "939d99a256254550af8fc64b3b02c25a.png",
+  "meta_file": "939d99a256254550af8fc64b3b02c25a.json"
+}

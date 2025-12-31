@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Model files (large files)
+*.pt
+*.pth
+*.pkl
+*.pickle
+*.safetensors
+*.bin
+*.h5
+*.ckpt
+
+# Hugging Face cache
+.hf_cache/
+**/.hf_cache/
+.cache/
+**/.cache/
+
+# Data files (large)
+*.idx3-ubyte
+*.idx1-ubyte
+*.gz
+*.ubyte
+
+# Image files (if not needed)
+# *.jpg
+# *.jpeg
+# *.png
+
+# Output files
+app/diffusers/outputs/
+app/data/yolo/**/original/
+app/data/yolo/**/result/
+
+# MNIST data (large binary files)
+app/data/fashion-mnist/
+app/data/number-mnist/
+app/mnist/app/data/
+app/mnist/mnist/data/
+mnist/data/
+
+# Environment
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+

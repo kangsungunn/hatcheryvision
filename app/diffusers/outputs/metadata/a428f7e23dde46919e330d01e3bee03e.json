@@ -1,0 +1,15 @@
+{
+  "id": "a428f7e23dde46919e330d01e3bee03e",
+  "created_at": "2025-12-29T06:48:24.984574Z",
+  "model_id": "stabilityai/sdxl-turbo",
+  "prompt": "Please make a Ghibli version of the photo of Jensen Huang wearing a dress.",
+  "negative_prompt": null,
+  "width": 768,
+  "height": 768,
+  "steps": 4,
+  "guidance_scale": 0.0,
+  "seed": null,
+  "device": "cuda",
+  "image_file": "a428f7e23dde46919e330d01e3bee03e.png",
+  "meta_file": "a428f7e23dde46919e330d01e3bee03e.json"
+}

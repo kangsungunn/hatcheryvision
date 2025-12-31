@@ -1,0 +1,15 @@
+{
+  "id": "c6e51ce298cf4b9bbea0f16bff981ef0",
+  "created_at": "2025-12-29T06:13:51.062066Z",
+  "model_id": "stabilityai/sdxl-turbo",
+  "prompt": "아이언맨을 만들어줘.",
+  "negative_prompt": null,
+  "width": 768,
+  "height": 768,
+  "steps": 4,
+  "guidance_scale": 0.0,
+  "seed": null,
+  "device": "cuda",
+  "image_file": "c6e51ce298cf4b9bbea0f16bff981ef0.png",
+  "meta_file": "c6e51ce298cf4b9bbea0f16bff981ef0.json"
+}

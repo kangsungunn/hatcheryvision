@@ -1,0 +1,15 @@
+{
+  "id": "addf1a86630140cbb5f2f58c5160da22",
+  "created_at": "2025-12-29T06:09:00.003528Z",
+  "model_id": "stabilityai/sdxl-turbo",
+  "prompt": "a cute dog, cinematic lighting",
+  "negative_prompt": null,
+  "width": 768,
+  "height": 768,
+  "steps": 4,
+  "guidance_scale": 0.0,
+  "seed": null,
+  "device": "cuda",
+  "image_file": "addf1a86630140cbb5f2f58c5160da22.png",
+  "meta_file": "addf1a86630140cbb5f2f58c5160da22.json"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "3dee372aabd948b9b9a25372c59c4e5a",
+  "created_at": "2025-12-29T06:20:45.678048Z",
+  "model_id": "stabilityai/sdxl-turbo",
+  "prompt": "make me iron man",
+  "negative_prompt": null,
+  "width": 768,
+  "height": 768,
+  "steps": 4,
+  "guidance_scale": 0.0,
+  "seed": null,
+  "device": "cuda",
+  "image_file": "3dee372aabd948b9b9a25372c59c4e5a.png",
+  "meta_file": "3dee372aabd948b9b9a25372c59c4e5a.json"
+}

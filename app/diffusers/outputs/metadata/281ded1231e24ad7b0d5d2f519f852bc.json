@@ -1,0 +1,15 @@
+{
+  "id": "281ded1231e24ad7b0d5d2f519f852bc",
+  "created_at": "2025-12-29T06:35:29.586244Z",
+  "model_id": "stabilityai/sdxl-turbo",
+  "prompt": "They asked me to make a Ghibli version of Iron Man.",
+  "negative_prompt": null,
+  "width": 768,
+  "height": 768,
+  "steps": 4,
+  "guidance_scale": 0.0,
+  "seed": null,
+  "device": "cuda",
+  "image_file": "281ded1231e24ad7b0d5d2f519f852bc.png",
+  "meta_file": "281ded1231e24ad7b0d5d2f519f852bc.json"
+}

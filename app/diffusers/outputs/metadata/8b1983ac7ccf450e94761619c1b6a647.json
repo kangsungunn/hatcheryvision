@@ -1,0 +1,15 @@
+{
+  "id": "8b1983ac7ccf450e94761619c1b6a647",
+  "created_at": "2025-12-29T06:04:51.693488Z",
+  "model_id": "stabilityai/sdxl-turbo",
+  "prompt": "귀여운 강아지 사진을 만들어줘.",
+  "negative_prompt": null,
+  "width": 768,
+  "height": 768,
+  "steps": 4,
+  "guidance_scale": 0.0,
+  "seed": null,
+  "device": "cuda",
+  "image_file": "8b1983ac7ccf450e94761619c1b6a647.png",
+  "meta_file": "8b1983ac7ccf450e94761619c1b6a647.json"
+}

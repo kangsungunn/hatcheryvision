@@ -1,0 +1,15 @@
+{
+  "id": "387c845a456140348a7f4ef344f3b0ca",
+  "created_at": "2025-12-29T05:13:20.265195Z",
+  "model_id": "stabilityai/sdxl-turbo",
+  "prompt": "a cute robot barista, cinematic lighting",
+  "negative_prompt": null,
+  "width": 768,
+  "height": 768,
+  "steps": 4,
+  "guidance_scale": 0.0,
+  "seed": 42,
+  "device": "cuda",
+  "image_file": "387c845a456140348a7f4ef344f3b0ca.png",
+  "meta_file": "387c845a456140348a7f4ef344f3b0ca.json"
+}
